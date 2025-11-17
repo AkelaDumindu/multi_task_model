@@ -1,0 +1,10 @@
+{
+  "input_dim": 640,
+  "svd_n_components": 256,
+  "sbert_model": "all-MiniLM-L6-v2",
+  "tfidf_max_features": 20000,
+  "tfidf_svd_components": 500,
+  "created_at": "2025-11-16T07:29:38.331300Z",
+  "num_devs": 294,
+  "num_types": 4
+}
